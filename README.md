@@ -76,7 +76,7 @@
 
 ## 🤝 Let's Connect
 
-💬 Open for collaboration, internships, and AI projects!
+💬 Open for collaboration and AI projects!
 
 ---
 
